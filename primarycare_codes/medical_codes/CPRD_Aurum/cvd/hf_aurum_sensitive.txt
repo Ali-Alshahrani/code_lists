@@ -1,0 +1,77 @@
+medcodeid	term	snomedctconceptid	label
+2660881000006116	High output heart failure	10091002	1
+2664351000006113	Chronic right-sided heart failure	10335000	1
+18472010	Acute congestive heart failure	10633002	1
+4193361000006119	Chronic left-sided heart failure	111283005	1
+14742661000006115	Left ventricular failure with normal ejection fraction due to valvular heart disease	1204200007	1
+206703015	Right heart failure	128404006	1
+216184014	Congestive heart failure monitoring	134378009	1
+216207010	Left ventricular systolic dysfunction	134401001	1
+8048061000006111	Chronic combined systolic and diastolic heart failure	153941000119100	1
+1576321000006113	Cause of Death- Congestive Cardiac Failure	1576321000006109	1
+14015051000006114	Acute on chronic right-sided congestive heart failure	16838951000119100	1
+1747691000006119	Emergency heart failure admission since last appointment	1747691000006103	1
+504901000006118	Benign hypertensive heart disease with congestive cardiac failure	194767001	1
+741701000006114	Hypertensive heart and renal disease with (congestive) heart failure	194779001	1
+789941000006117	Hypertensive heart and renal disease with both (congestive) heart failure and renal failure	194781004	1
+300179017	Decompensated cardiac failure	195111005	1
+300180019	Compensated cardiac failure	195112003	1
+300190010	Acute left ventricular failure	195114002	1
+300217019	Post cardiac operation heart failure NOS	195130005	1
+1991651000006115	Severe left ventricular systolic dysfunction	1991651000006104	1
+316833010	Congenital cardiac failure	206586007	1
+8011111000006111	Congestive heart failure with right heart failure	23341000119109	1
+411506018	impaired left ventricular function	275514001	1
+6043761000006113	Refractory heart failure	314206003	1
+6204381000006117	Acute right-sided heart failure	359617009	1
+728681000006116	Malignant hypertensive heart disease without congestive heart failure	36315003	1
+2504341000006116	Acute left heart failure	364006	1
+490972013	Right ventricular failure	367363000	1
+1488804017	Heart failure confirmed	395105005	1
+1489358014	Left ventricular diastolic dysfunction	395704004	1
+2159197017	Echocardiogram shows left ventricular systolic dysfunction	407596008	1
+2159198010	Echocardiogram shows left ventricular diastolic dysfunction	407597004	1
+2549208013	Emergency hospital admission for heart failure	416683003	1
+6914191000006115	Systolic heart failure	417996009	1
+6919191000006119	Diastolic heart failure	418304008	1
+70653017	Congestive heart failure	42343007	1
+7025691000006110	Decompensated chronic heart failure	424404003	1
+7052811000006113	Right heart failure due to pulmonary hypertension	426012001	1
+7056281000006118	Congestive heart failure due to left ventricular systolic dysfunction	426263006	1
+2675255018	Congestive heart failure due to valvular disease	426611007	1
+2694523019	Left ventricular cardiac dysfunction	429589006	1
+7119751000006110	Chronic systolic dysfunction of left ventricle	430396006	1
+7208001000006118	Congestive heart failure, hypertension, age 75 years or older, diabetes, and previous stroke or transient ischaemic attack risk score	438367009	1
+7250571000006113	Chronic systolic heart failure	441481004	1
+7251291000006119	Chronic diastolic heart failure	441530006	1
+3213831000006118	Right heart failure secondary to left heart failure	44313006	1
+7275961000006118	Acute on chronic diastolic heart failure	443344007	1
+1647701000000118	Heart failure with normal ejection fraction	446221000	1
+3244761000006113	Hypertensive heart failure	46113002	1
+7487181000006110	Dysfunction of right cardiac ventricle	473365008	1
+3283871000006117	Chronic heart failure	48447003	1
+2581861000006110	Hypertensive heart disease with congestive heart failure	5148006	1
+1165041000000115	Heart failure resolved	521691000000100	1
+2585431000006117	Chronic left-sided congestive heart failure	5375005	1
+94251011	Acute heart failure	56675007	1
+3589241000006116	Chronic right-sided congestive heart failure	66989003	1
+7507301000006110	Acute exacerbation of chronic congestive heart failure	698296002	1
+7510321000006115	Asymptomatic left ventricular systolic dysfunction	698592004	1
+7510341000006110	Symptomatic congestive heart failure	698594003	1
+7573171000006116	Heart failure with reduced ejection fraction	703272007	1
+7573181000006118	Heart failure with reduced ejection fraction due to coronary artery disease	703273002	1
+7573191000006115	Heart failure with reduced ejection fraction due to myocarditis	703274008	1
+7573201000006117	Heart failure with reduced ejection fraction due to cardiomyopathy	703275009	1
+7573211000006119	Heart failure with reduced ejection fraction due to heart valve disease	703276005	1
+8234591000006113	Generalised left ventricular dysfunction	759821000000103	1
+8234601000006117	Regional left ventricular dysfunction	759831000000101	1
+8234611000006119	Left ventricular dysfunction due to right ventricular interaction	759841000000105	1
+13910671000006110	Heart failure with mid range ejection fraction	788950000	1
+3809001000006112	Acute right-sided congestive heart failure	80479009	1
+3842421000006111	Congestive rheumatic heart failure	82523003	1
+139475013	Heart failure	84114007	1
+3886041000006118	Left heart failure	85232009	1
+14151151000006111	Heart failure due to thyrotoxicosis	898208007	1
+905391000006119	[RFC] Cardiac failure	905391000006103	1
+510016018	Biventricular congestive heart failure	92506005	1
+8030311000006111	Exacerbation of congestive heart failure	96311000119109	1
